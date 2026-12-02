@@ -3,6 +3,8 @@ bot:
   - v3.12.x
 build_platform:
   linux_ppc64le: linux_64
+  # cross-compile osx-64 from osx-arm64 due to extreme time to build on osx-64
+  osx_64: osx_arm64
 conda_build:
   pkg_format: '2'
 conda_build_tool: rattler-build
