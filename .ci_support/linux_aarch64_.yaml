@@ -51,7 +51,7 @@ libavif:
 libcurl:
 - '8'
 libdeflate:
-- '1.26'
+- '1.27'
 libheif:
 - '1.23'
 libiconv:
