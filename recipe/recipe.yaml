@@ -18,7 +18,7 @@ source:
     - poppler2607.patch
 
 build:
-  number: 17
+  number: 18
 
 outputs:
   - staging:
