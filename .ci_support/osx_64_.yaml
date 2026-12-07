@@ -67,7 +67,7 @@ libnetcdf:
 libpng:
 - '1.6'
 libpq:
-- '18'
+- '19'
 libwebp_base:
 - '1'
 libxml2_devel:
@@ -89,9 +89,9 @@ pin_run_as_build:
     min_pin: x.x
     max_pin: x.x
 poppler:
-- '26.07'
+- '26.12'
 postgresql:
-- '18'
+- '19'
 proj:
 - '9.9'
 python:
