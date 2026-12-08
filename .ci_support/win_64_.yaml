@@ -73,13 +73,13 @@ openjpeg:
 openssl:
 - '3.5'
 pcre2:
-- '10.47'
+- '10.49'
 pin_run_as_build:
   python:
     min_pin: x.x
     max_pin: x.x
 poppler:
-- '26.11'
+- '26.12'
 postgresql:
 - '18'
 proj:
