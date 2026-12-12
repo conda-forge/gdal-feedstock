@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "3.13.3"
+  version: "3.13.4"
 
 recipe:
   name: libgdal-split
@@ -9,7 +9,7 @@ recipe:
 
 source:
   url: http://download.osgeo.org/gdal/${{ version }}/gdal-${{ version }}.tar.xz
-  sha256: a3348c2102dd91962290007d7c293b467bb1b0cd89f086f24bb97b9b653a9804
+  sha256: 25a42ef83b89f24686aea4f6ef83c245c507100a3733543512dad468209d819b
   patches:
     - if: osx
       then: 000_cmake.patch
@@ -19,7 +19,7 @@ source:
     - kealib20.patch
 
 build:
-  number: 17
+  number: 0
 
 outputs:
   - staging:
