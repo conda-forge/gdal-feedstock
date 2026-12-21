@@ -11,7 +11,7 @@ jobs:
       win_64_:
         CONFIG: win_64_
         UPLOAD_PACKAGES: 'True'
-        build_platform: win-64
+        CF_BUILD_PLATFORM: win-64
         build_workspace_dir: D:\bld\
         free_disk_space: skip
         pagefile_size: 0
@@ -30,14 +30,14 @@ jobs:
         call ".scripts\run_win_build.bat"
       displayName: Run Windows build
       env:
+        CF_BUILD_PLATFORM: $(CF_BUILD_PLATFORM)
         CI: azure
-        CONFIG: $(CONFIG)
         CONDA_BLD_PATH: $(build_workspace_dir)
+        CONFIG: $(CONFIG)
         MINIFORGE_HOME: $(tools_install_dir)
         PYTHONUNBUFFERED: 1
         UPLOAD_PACKAGES: $(UPLOAD_PACKAGES)
         UPLOAD_TEMP: $(UPLOAD_TEMP)
-        build_platform: $(build_platform)
         flow_run_id: azure_$(Build.BuildNumber).$(System.JobAttempt)
         remote_url: $(Build.Repository.Uri)
         sha: $(Build.SourceVersion)
